@@ -2,10 +2,9 @@ import { motion } from "framer-motion";
 import {
     ArrowRight,
     Download,
-    // Briefcase,
     MapPin,
 } from "lucide-react";
-// import Button from "../../ui/Button";
+
 
 
 import { personalInfo } from "../../../data/portfolioData";
