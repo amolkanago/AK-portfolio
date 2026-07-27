@@ -54,7 +54,7 @@ export default function HeroContent() {
                     dark:text-white
                 "
             >
-                Hi, I'm{" "}
+                Hey, I'm{" "}
                 <span
                     className="
                         bg-gradient-to-r
