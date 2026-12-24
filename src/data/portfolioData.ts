@@ -75,7 +75,7 @@ export const experienceData = [
     title: "Software Developer",
     company: "iNetFrame Technologies Pvt. Ltd.",
     location: "Bengaluru, India",
-    duration: "2024 - Present",
+    duration: "2024 - 2025",
     responsibilities: [
       "Built enterprise healthcare and workflow-driven applications using React.js and TypeScript.",
       "Developed reusable component libraries that reduced feature development time by 40%.",

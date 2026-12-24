@@ -66,7 +66,7 @@ export default function AboutInfoCards() {
 
                     <div className="space-y-1">
                         <p className="text-xs font-medium uppercase tracking-widest text-slate-500 dark:text-slate-400">
-                            Current Role
+                            Professional Focus
                         </p>
 
                         <p className="text-lg font-semibold text-slate-900 dark:text-white">
